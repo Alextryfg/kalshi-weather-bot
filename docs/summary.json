@@ -1,19 +1,418 @@
 {
-  "generated_at": "2026-12-04T18:37:46.659Z",
+  "generated_at": "2026-12-05T01:29:34.266Z",
   "mode": "simulation",
   "bankroll_usd": 7.35000000000058,
-  "realized_pnl_today_usd": 0,
-  "realized_pnl_total_usd": -992.5500000000003,
-  "open_positions": [
-    {
-      "ticker": "KXHIGHNY-26DEC04-B58.5",
-      "side": "no",
-      "contracts": 1,
-      "price_cents": 10,
-      "entry_ts": "2026-12-04T18:37:43.677Z"
-    }
-  ],
+  "realized_pnl_today_usd": -0.1,
+  "realized_pnl_total_usd": -992.6500000000003,
+  "open_positions": [],
   "recent_decisions": [
+    {
+      "ts": "2026-12-05T01:29:33.012Z",
+      "ticker": "KXHIGHDEN-26DEC04-B46.5",
+      "city": "Denver",
+      "model_prob": 0.1736949361763897,
+      "market_prob": 0.12,
+      "edge_pp": 0.3694936176389705,
+      "side": "yes",
+      "decision": "no_edge",
+      "gate_failures": null
+    },
+    {
+      "ts": "2026-12-05T01:29:32.979Z",
+      "ticker": "KXHIGHDEN-26DEC04-B50.5",
+      "city": "Denver",
+      "model_prob": 0.10250851227208568,
+      "market_prob": 0.45,
+      "edge_pp": 29.749148772791436,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "gate0a_extreme_price: limit 100¢ outside [10, 80],gate1_liquidity: counterparty depth 0 < 20,size_zero"
+    },
+    {
+      "ts": "2026-12-05T01:29:32.962Z",
+      "ticker": "KXHIGHDEN-26DEC04-T44",
+      "city": "Denver",
+      "model_prob": 0.9039325190978604,
+      "market_prob": 0.03,
+      "edge_pp": 82.39325190978604,
+      "side": "yes",
+      "decision": "reject",
+      "gate_failures": "gate0a_extreme_price: limit 3¢ outside [10, 80],gate1_liquidity: counterparty depth 2 < 20"
+    },
+    {
+      "ts": "2026-12-05T01:29:32.945Z",
+      "ticker": "KXHIGHDEN-26DEC04-T51",
+      "city": "Denver",
+      "model_prob": 0.02,
+      "market_prob": 0.39,
+      "edge_pp": 32,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "gate0a_extreme_price: limit 100¢ outside [10, 80],gate1_liquidity: counterparty depth 0 < 20,size_zero"
+    },
+    {
+      "ts": "2026-12-05T01:29:32.928Z",
+      "ticker": "KXHIGHDEN-26DEC05-B37.5",
+      "city": "Denver",
+      "model_prob": 0.17585883412261866,
+      "market_prob": 0.23,
+      "edge_pp": 0.4141165877381354,
+      "side": "no",
+      "decision": "no_edge",
+      "gate_failures": null
+    },
+    {
+      "ts": "2026-12-05T01:29:32.910Z",
+      "ticker": "KXHIGHDEN-26DEC05-B39.5",
+      "city": "Denver",
+      "model_prob": 0.1594745235696048,
+      "market_prob": 0.515,
+      "edge_pp": 30.552547643039524,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "gate1_liquidity: counterparty depth 5 < 20,size_zero"
+    },
+    {
+      "ts": "2026-12-05T01:29:32.893Z",
+      "ticker": "KXHIGHDEN-26DEC05-B41.5",
+      "city": "Denver",
+      "model_prob": 0.11907768006730568,
+      "market_prob": 0.19,
+      "edge_pp": 2.092231993269432,
+      "side": "no",
+      "decision": "no_edge",
+      "gate_failures": null
+    },
+    {
+      "ts": "2026-12-05T01:29:32.807Z",
+      "ticker": "KXHIGHMIA-26DEC04-B84.5",
+      "city": "Miami",
+      "model_prob": 0.17122345679577133,
+      "market_prob": 0.47,
+      "edge_pp": 24.877654320422863,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "gate5_settlement: 4.5h to close < 6h,size_zero"
+    },
+    {
+      "ts": "2026-12-05T01:29:32.790Z",
+      "ticker": "KXHIGHMIA-26DEC04-B86.5",
+      "city": "Miami",
+      "model_prob": 0.1403207104787073,
+      "market_prob": 0.06,
+      "edge_pp": 3.0320710478707316,
+      "side": "yes",
+      "decision": "no_edge",
+      "gate_failures": null
+    },
+    {
+      "ts": "2026-12-05T01:29:32.774Z",
+      "ticker": "KXHIGHMIA-26DEC04-B88.5",
+      "city": "Miami",
+      "model_prob": 0.0946867050674115,
+      "market_prob": 0.06,
+      "edge_pp": -1.5313294932588493,
+      "side": "yes",
+      "decision": "no_edge",
+      "gate_failures": null
+    },
+    {
+      "ts": "2026-12-05T01:29:32.739Z",
+      "ticker": "KXHIGHMIA-26DEC04-T89",
+      "city": "Miami",
+      "model_prob": 0.02,
+      "market_prob": 0.03,
+      "edge_pp": -4,
+      "side": "no",
+      "decision": "no_edge",
+      "gate_failures": null
+    },
+    {
+      "ts": "2026-12-05T01:29:32.722Z",
+      "ticker": "KXHIGHMIA-26DEC05-B82.5",
+      "city": "Miami",
+      "model_prob": 0.1707356354144277,
+      "market_prob": 0.1,
+      "edge_pp": 2.0735635414427707,
+      "side": "yes",
+      "decision": "no_edge",
+      "gate_failures": null
+    },
+    {
+      "ts": "2026-12-05T01:29:32.705Z",
+      "ticker": "KXHIGHMIA-26DEC05-B84.5",
+      "city": "Miami",
+      "model_prob": 0.13918089766668584,
+      "market_prob": 0.735,
+      "edge_pp": 54.58191023333141,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "gate1_liquidity: counterparty depth 2 < 20,size_zero"
+    },
+    {
+      "ts": "2026-12-05T01:29:32.688Z",
+      "ticker": "KXHIGHMIA-26DEC05-B86.5",
+      "city": "Miami",
+      "model_prob": 0.09342081161066207,
+      "market_prob": 0.275,
+      "edge_pp": 13.157918838933796,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "gate0a_extreme_price: limit 85¢ outside [10, 80],size_zero"
+    },
+    {
+      "ts": "2026-12-05T01:29:32.671Z",
+      "ticker": "KXHIGHMIA-26DEC05-B88.5",
+      "city": "Miami",
+      "model_prob": 0.05163069481095173,
+      "market_prob": 0.07,
+      "edge_pp": -3.163069481095172,
+      "side": "no",
+      "decision": "no_edge",
+      "gate_failures": null
+    },
+    {
+      "ts": "2026-12-05T01:29:32.604Z",
+      "ticker": "KXHIGHLAX-26DEC04-B65.5",
+      "city": "Los Angeles",
+      "model_prob": 0.15204765514827856,
+      "market_prob": 0.41,
+      "edge_pp": 20.79523448517214,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "gate1_liquidity: counterparty depth 11 < 20,size_zero"
+    },
+    {
+      "ts": "2026-12-05T01:29:32.586Z",
+      "ticker": "KXHIGHLAX-26DEC04-B67.5",
+      "city": "Los Angeles",
+      "model_prob": 0.10877207081549045,
+      "market_prob": 0.25,
+      "edge_pp": 9.122792918450955,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "gate0a_extreme_price: limit 100¢ outside [10, 80],gate1_liquidity: counterparty depth 0 < 20,size_zero"
+    },
+    {
+      "ts": "2026-12-05T01:29:32.536Z",
+      "ticker": "KXHIGHLAX-26DEC04-T70",
+      "city": "Los Angeles",
+      "model_prob": 0.02,
+      "market_prob": 0.05,
+      "edge_pp": -1.9999999999999996,
+      "side": "no",
+      "decision": "no_edge",
+      "gate_failures": null
+    },
+    {
+      "ts": "2026-12-05T01:29:32.500Z",
+      "ticker": "KXHIGHLAX-26DEC05-B65.5",
+      "city": "Los Angeles",
+      "model_prob": 0.03559128590249705,
+      "market_prob": 0.5,
+      "edge_pp": 41.440871409750294,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "size_zero"
+    },
+    {
+      "ts": "2026-12-05T01:29:32.483Z",
+      "ticker": "KXHIGHLAX-26DEC05-B67.5",
+      "city": "Los Angeles",
+      "model_prob": 0.02,
+      "market_prob": 0.475,
+      "edge_pp": 40.49999999999999,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "size_zero"
+    },
+    {
+      "ts": "2026-12-05T01:29:31.370Z",
+      "ticker": "KXHIGHCHI-26DEC04-B58.5",
+      "city": "Chicago",
+      "model_prob": 0.1449383904178716,
+      "market_prob": 0.41,
+      "edge_pp": 21.50616095821284,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "gate0a_extreme_price: limit 100¢ outside [10, 80],gate1_liquidity: counterparty depth 0 < 20,gate5_settlement: 5.5h to close < 6h,size_zero"
+    },
+    {
+      "ts": "2026-12-05T01:29:31.353Z",
+      "ticker": "KXHIGHCHI-26DEC04-B60.5",
+      "city": "Chicago",
+      "model_prob": 0.09998451496848038,
+      "market_prob": 0.095,
+      "edge_pp": -4.501548503151962,
+      "side": "yes",
+      "decision": "no_edge",
+      "gate_failures": null
+    },
+    {
+      "ts": "2026-12-05T01:29:31.336Z",
+      "ticker": "KXHIGHCHI-26DEC04-B62.5",
+      "city": "Chicago",
+      "model_prob": 0.05679164360520583,
+      "market_prob": 0.03,
+      "edge_pp": -2.3208356394794167,
+      "side": "yes",
+      "decision": "no_edge",
+      "gate_failures": null
+    },
+    {
+      "ts": "2026-12-05T01:29:31.318Z",
+      "ticker": "KXHIGHCHI-26DEC04-B64.5",
+      "city": "Chicago",
+      "model_prob": 0.02655945546035232,
+      "market_prob": 0.03,
+      "edge_pp": -4.655945546035232,
+      "side": "no",
+      "decision": "no_edge",
+      "gate_failures": null
+    },
+    {
+      "ts": "2026-12-05T01:29:31.283Z",
+      "ticker": "KXHIGHCHI-26DEC04-T65",
+      "city": "Chicago",
+      "model_prob": 0.02,
+      "market_prob": 0.03,
+      "edge_pp": -4,
+      "side": "no",
+      "decision": "no_edge",
+      "gate_failures": null
+    },
+    {
+      "ts": "2026-12-05T01:29:31.249Z",
+      "ticker": "KXHIGHCHI-26DEC05-B54.5",
+      "city": "Chicago",
+      "model_prob": 0.07951324210314203,
+      "market_prob": 0.28,
+      "edge_pp": 15.048675789685799,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "gate0a_extreme_price: limit 82¢ outside [10, 80],size_zero"
+    },
+    {
+      "ts": "2026-12-05T01:29:31.232Z",
+      "ticker": "KXHIGHCHI-26DEC05-B56.5",
+      "city": "Chicago",
+      "model_prob": 0.04140162377639134,
+      "market_prob": 0.46,
+      "edge_pp": 36.85983762236087,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "size_zero"
+    },
+    {
+      "ts": "2026-12-05T01:29:31.216Z",
+      "ticker": "KXHIGHCHI-26DEC05-B58.5",
+      "city": "Chicago",
+      "model_prob": 0.02,
+      "market_prob": 0.11,
+      "edge_pp": 4,
+      "side": "no",
+      "decision": "no_edge",
+      "gate_failures": null
+    },
+    {
+      "ts": "2026-12-05T01:29:31.198Z",
+      "ticker": "KXHIGHCHI-26DEC05-T52",
+      "city": "Chicago",
+      "model_prob": 0.14181015152386167,
+      "market_prob": 0.415,
+      "edge_pp": 22.31898484761383,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "gate0a_extreme_price: limit 98¢ outside [10, 80],gate1_liquidity: counterparty depth 1 < 20,size_zero"
+    },
+    {
+      "ts": "2026-12-05T01:29:31.181Z",
+      "ticker": "KXHIGHCHI-26DEC05-T59",
+      "city": "Chicago",
+      "model_prob": 0.02,
+      "market_prob": 0.1,
+      "edge_pp": 3,
+      "side": "no",
+      "decision": "no_edge",
+      "gate_failures": null
+    },
+    {
+      "ts": "2026-12-05T01:29:31.148Z",
+      "ticker": "KXHIGHNY-26DEC04-B58.5",
+      "city": "New York",
+      "model_prob": 0.17347817225110773,
+      "market_prob": 0.945,
+      "edge_pp": 72.15218277488923,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "gate0a_extreme_price: limit 7¢ outside [10, 80],gate5_settlement: 4.5h to close < 6h"
+    },
+    {
+      "ts": "2026-12-05T01:29:31.130Z",
+      "ticker": "KXHIGHNY-26DEC04-B60.5",
+      "city": "New York",
+      "model_prob": 0.14636718556082862,
+      "market_prob": 0.055,
+      "edge_pp": 4.136718556082862,
+      "side": "yes",
+      "decision": "no_edge",
+      "gate_failures": null
+    },
+    {
+      "ts": "2026-12-05T01:29:31.079Z",
+      "ticker": "KXHIGHNY-26DEC04-T63",
+      "city": "New York",
+      "model_prob": 0.02,
+      "market_prob": 0.05,
+      "edge_pp": -1.9999999999999996,
+      "side": "no",
+      "decision": "no_edge",
+      "gate_failures": null
+    },
+    {
+      "ts": "2026-12-05T01:29:31.060Z",
+      "ticker": "KXHIGHNY-26DEC05-B65.5",
+      "city": "New York",
+      "model_prob": 0.052706264625926647,
+      "market_prob": 0.445,
+      "edge_pp": 34.229373537407334,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "size_zero"
+    },
+    {
+      "ts": "2026-12-05T01:29:31.043Z",
+      "ticker": "KXHIGHNY-26DEC05-B67.5",
+      "city": "New York",
+      "model_prob": 0.02412344700221747,
+      "market_prob": 0.275,
+      "edge_pp": 20.087655299778255,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "gate1_liquidity: counterparty depth 1 < 20,size_zero"
+    },
+    {
+      "ts": "2026-12-05T01:29:31.007Z",
+      "ticker": "KXHIGHNY-26DEC05-B71.5",
+      "city": "New York",
+      "model_prob": 0.02,
+      "market_prob": 0.12,
+      "edge_pp": 5,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "gate0a_extreme_price: limit 100¢ outside [10, 80],gate1_liquidity: counterparty depth 0 < 20,size_zero"
+    },
+    {
+      "ts": "2026-12-05T01:29:30.990Z",
+      "ticker": "KXHIGHNY-26DEC05-T65",
+      "city": "New York",
+      "model_prob": 0.02,
+      "market_prob": 0.185,
+      "edge_pp": 11.5,
+      "side": "no",
+      "decision": "reject",
+      "gate_failures": "gate0a_extreme_price: limit 85¢ outside [10, 80],gate1_liquidity: counterparty depth 5 < 20,size_zero"
+    },
     {
       "ts": "2026-12-04T18:37:46.657Z",
       "ticker": "KXHIGHDEN-26DEC04-B44.5",
@@ -156,413 +555,6 @@
       "side": "yes",
       "decision": "reject",
       "gate_failures": "gate0a_extreme_price: limit 3¢ outside [10, 80]"
-    },
-    {
-      "ts": "2026-12-04T18:37:45.625Z",
-      "ticker": "KXHIGHMIA-26DEC04-T89",
-      "city": "Miami",
-      "model_prob": 0.02,
-      "market_prob": 0.03,
-      "edge_pp": -4,
-      "side": "no",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:45.563Z",
-      "ticker": "KXHIGHMIA-26DEC05-B82.5",
-      "city": "Miami",
-      "model_prob": 0.16867988520723753,
-      "market_prob": 0.02,
-      "edge_pp": 9.867988520723754,
-      "side": "yes",
-      "decision": "reject",
-      "gate_failures": "gate0a_extreme_price: limit 2¢ outside [10, 80],gate1_liquidity: counterparty depth 1 < 20"
-    },
-    {
-      "ts": "2026-12-04T18:37:45.502Z",
-      "ticker": "KXHIGHMIA-26DEC05-B84.5",
-      "city": "Miami",
-      "model_prob": 0.13477167000689227,
-      "market_prob": 0.665,
-      "edge_pp": 48.02283299931078,
-      "side": "no",
-      "decision": "reject",
-      "gate_failures": "size_zero"
-    },
-    {
-      "ts": "2026-12-04T18:37:45.441Z",
-      "ticker": "KXHIGHMIA-26DEC05-B86.5",
-      "city": "Miami",
-      "model_prob": 0.08866290387469167,
-      "market_prob": 0.345,
-      "edge_pp": 20.63370961253083,
-      "side": "no",
-      "decision": "reject",
-      "gate_failures": "size_zero"
-    },
-    {
-      "ts": "2026-12-04T18:37:45.381Z",
-      "ticker": "KXHIGHMIA-26DEC05-B88.5",
-      "city": "Miami",
-      "model_prob": 0.04802683010234576,
-      "market_prob": 0.05,
-      "edge_pp": -4.802683010234576,
-      "side": "no",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:45.320Z",
-      "ticker": "KXHIGHMIA-26DEC05-T82",
-      "city": "Miami",
-      "model_prob": 0.3935801892040254,
-      "market_prob": 0.05,
-      "edge_pp": 29.358018920402536,
-      "side": "yes",
-      "decision": "reject",
-      "gate_failures": "gate0a_extreme_price: limit 5¢ outside [10, 80]"
-    },
-    {
-      "ts": "2026-12-04T18:37:45.260Z",
-      "ticker": "KXHIGHMIA-26DEC05-T89",
-      "city": "Miami",
-      "model_prob": 0.02,
-      "market_prob": 0.01,
-      "edge_pp": -4,
-      "side": "yes",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:45.200Z",
-      "ticker": "KXHIGHLAX-26DEC04-B63.5",
-      "city": "Los Angeles",
-      "model_prob": 0.12305453228631513,
-      "market_prob": 0.025,
-      "edge_pp": 4.805453228631514,
-      "side": "yes",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:45.139Z",
-      "ticker": "KXHIGHLAX-26DEC04-B65.5",
-      "city": "Los Angeles",
-      "model_prob": 0.07693471488061088,
-      "market_prob": 0.535,
-      "edge_pp": 40.806528511938915,
-      "side": "no",
-      "decision": "reject",
-      "gate_failures": "size_zero"
-    },
-    {
-      "ts": "2026-12-04T18:37:45.078Z",
-      "ticker": "KXHIGHLAX-26DEC04-B67.5",
-      "city": "Los Angeles",
-      "model_prob": 0.039604159195820055,
-      "market_prob": 0.025,
-      "edge_pp": -3.5395840804179945,
-      "side": "yes",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:44.893Z",
-      "ticker": "KXHIGHLAX-26DEC04-T70",
-      "city": "Los Angeles",
-      "model_prob": 0.02,
-      "market_prob": 0.03,
-      "edge_pp": -4,
-      "side": "no",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:44.833Z",
-      "ticker": "KXHIGHLAX-26DEC05-B63.5",
-      "city": "Los Angeles",
-      "model_prob": 0.07221690635031941,
-      "market_prob": 0.06,
-      "edge_pp": -3.7783093649680586,
-      "side": "yes",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:44.769Z",
-      "ticker": "KXHIGHLAX-26DEC05-B65.5",
-      "city": "Los Angeles",
-      "model_prob": 0.036392047095989644,
-      "market_prob": 0.58,
-      "edge_pp": 49.36079529040103,
-      "side": "no",
-      "decision": "reject",
-      "gate_failures": "size_zero"
-    },
-    {
-      "ts": "2026-12-04T18:37:44.709Z",
-      "ticker": "KXHIGHLAX-26DEC05-B67.5",
-      "city": "Los Angeles",
-      "model_prob": 0.02,
-      "market_prob": 0.38,
-      "edge_pp": 31,
-      "side": "no",
-      "decision": "reject",
-      "gate_failures": "size_zero"
-    },
-    {
-      "ts": "2026-12-04T18:37:44.588Z",
-      "ticker": "KXHIGHLAX-26DEC05-T63",
-      "city": "Los Angeles",
-      "model_prob": 0.032076724431179704,
-      "market_prob": 0.01,
-      "edge_pp": -2.7923275568820296,
-      "side": "yes",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:44.527Z",
-      "ticker": "KXHIGHLAX-26DEC05-T70",
-      "city": "Los Angeles",
-      "model_prob": 0.02,
-      "market_prob": 0.01,
-      "edge_pp": -4,
-      "side": "yes",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:44.466Z",
-      "ticker": "KXHIGHCHI-26DEC04-B58.5",
-      "city": "Chicago",
-      "model_prob": 0.0878570772129994,
-      "market_prob": 0.445,
-      "edge_pp": 30.714292278700057,
-      "side": "no",
-      "decision": "reject",
-      "gate_failures": "gate1_liquidity: counterparty depth 5 < 20,size_zero"
-    },
-    {
-      "ts": "2026-12-04T18:37:44.405Z",
-      "ticker": "KXHIGHCHI-26DEC04-B60.5",
-      "city": "Chicago",
-      "model_prob": 0.047427452917876756,
-      "market_prob": 0.125,
-      "edge_pp": 2.757254708212324,
-      "side": "no",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:44.344Z",
-      "ticker": "KXHIGHCHI-26DEC04-B62.5",
-      "city": "Chicago",
-      "model_prob": 0.0210794848727337,
-      "market_prob": 0.03,
-      "edge_pp": -4.1079484872733705,
-      "side": "no",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:44.284Z",
-      "ticker": "KXHIGHCHI-26DEC04-B64.5",
-      "city": "Chicago",
-      "model_prob": 0.02,
-      "market_prob": 0.03,
-      "edge_pp": -4,
-      "side": "no",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:44.224Z",
-      "ticker": "KXHIGHCHI-26DEC04-T58",
-      "city": "Chicago",
-      "model_prob": 0.02,
-      "market_prob": 0.415,
-      "edge_pp": 34.49999999999999,
-      "side": "no",
-      "decision": "reject",
-      "gate_failures": "size_zero"
-    },
-    {
-      "ts": "2026-12-04T18:37:44.163Z",
-      "ticker": "KXHIGHCHI-26DEC04-T65",
-      "city": "Chicago",
-      "model_prob": 0.02,
-      "market_prob": 0.03,
-      "edge_pp": -4,
-      "side": "no",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:44.041Z",
-      "ticker": "KXHIGHCHI-26DEC05-B54.5",
-      "city": "Chicago",
-      "model_prob": 0.06775064046458579,
-      "market_prob": 0.32,
-      "edge_pp": 20.224935953541422,
-      "side": "no",
-      "decision": "reject",
-      "gate_failures": "gate0a_extreme_price: limit 81¢ outside [10, 80],size_zero"
-    },
-    {
-      "ts": "2026-12-04T18:37:43.980Z",
-      "ticker": "KXHIGHCHI-26DEC05-B56.5",
-      "city": "Chicago",
-      "model_prob": 0.033440758756202116,
-      "market_prob": 0.465,
-      "edge_pp": 38.155924124379794,
-      "side": "no",
-      "decision": "reject",
-      "gate_failures": "size_zero"
-    },
-    {
-      "ts": "2026-12-04T18:37:43.919Z",
-      "ticker": "KXHIGHCHI-26DEC05-B58.5",
-      "city": "Chicago",
-      "model_prob": 0.02,
-      "market_prob": 0.24,
-      "edge_pp": 17,
-      "side": "no",
-      "decision": "reject",
-      "gate_failures": "gate0a_extreme_price: limit 100¢ outside [10, 80],gate1_liquidity: counterparty depth 0 < 20,size_zero"
-    },
-    {
-      "ts": "2026-12-04T18:37:43.858Z",
-      "ticker": "KXHIGHCHI-26DEC05-T52",
-      "city": "Chicago",
-      "model_prob": 0.10463864557582203,
-      "market_prob": 0.01,
-      "edge_pp": 4.463864557582204,
-      "side": "yes",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:43.798Z",
-      "ticker": "KXHIGHCHI-26DEC05-T59",
-      "city": "Chicago",
-      "model_prob": 0.02,
-      "market_prob": 0.02,
-      "edge_pp": -5,
-      "side": "yes",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:43.676Z",
-      "ticker": "KXHIGHNY-26DEC04-B58.5",
-      "city": "New York",
-      "model_prob": 0.13342963484966663,
-      "market_prob": 0.905,
-      "edge_pp": 72.15703651503334,
-      "side": "no",
-      "decision": "trade",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:43.615Z",
-      "ticker": "KXHIGHNY-26DEC04-B60.5",
-      "city": "New York",
-      "model_prob": 0.08725563603784625,
-      "market_prob": 0.085,
-      "edge_pp": -4.774436396215376,
-      "side": "yes",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:43.554Z",
-      "ticker": "KXHIGHNY-26DEC04-B62.5",
-      "city": "New York",
-      "model_prob": 0.046982137776496846,
-      "market_prob": 0.03,
-      "edge_pp": -3.3017862223503154,
-      "side": "yes",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:43.432Z",
-      "ticker": "KXHIGHNY-26DEC04-T63",
-      "city": "New York",
-      "model_prob": 0.02,
-      "market_prob": 0.03,
-      "edge_pp": -4,
-      "side": "no",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T18:37:43.371Z",
-      "ticker": "KXHIGHNY-26DEC05-B65.5",
-      "city": "New York",
-      "model_prob": 0.060917330757649824,
-      "market_prob": 0.445,
-      "edge_pp": 33.408266924235015,
-      "side": "no",
-      "decision": "reject",
-      "gate_failures": "size_zero"
-    },
-    {
-      "ts": "2026-12-04T18:37:43.310Z",
-      "ticker": "KXHIGHNY-26DEC05-B67.5",
-      "city": "New York",
-      "model_prob": 0.02909052150467928,
-      "market_prob": 0.265,
-      "edge_pp": 18.590947849532075,
-      "side": "no",
-      "decision": "reject",
-      "gate_failures": "size_zero"
-    },
-    {
-      "ts": "2026-12-04T18:37:43.186Z",
-      "ticker": "KXHIGHNY-26DEC05-B71.5",
-      "city": "New York",
-      "model_prob": 0.02,
-      "market_prob": 0.02,
-      "edge_pp": -5,
-      "side": "yes",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T09:52:42.284Z",
-      "ticker": "KXHIGHDEN-26DEC04-B44.5",
-      "city": "Denver",
-      "model_prob": 0.11443969107947738,
-      "market_prob": 0.02,
-      "edge_pp": 4.443969107947737,
-      "side": "yes",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T09:52:42.215Z",
-      "ticker": "KXHIGHDEN-26DEC04-B46.5",
-      "city": "Denver",
-      "model_prob": 0.06901085080518221,
-      "market_prob": 0.12,
-      "edge_pp": 0.09891491948177844,
-      "side": "no",
-      "decision": "no_edge",
-      "gate_failures": null
-    },
-    {
-      "ts": "2026-12-04T09:52:42.147Z",
-      "ticker": "KXHIGHDEN-26DEC04-B48.5",
-      "city": "Denver",
-      "model_prob": 0.03426477829437147,
-      "market_prob": 0.205,
-      "edge_pp": 12.073522170562853,
-      "side": "no",
-      "decision": "reject",
-      "gate_failures": "gate0a_extreme_price: limit 83¢ outside [10, 80],gate1_liquidity: counterparty depth 3 < 20,size_zero"
     }
   ],
   "recent_orders": [
@@ -1069,6 +1061,10 @@
   ],
   "pnl_history": [
     {
+      "date": "2026-12-05",
+      "realized_pnl_usd": -0.1
+    },
+    {
       "date": "2026-12-02",
       "realized_pnl_usd": -0.09
     },
@@ -1119,10 +1115,6 @@
     {
       "date": "2026-11-06",
       "realized_pnl_usd": -0.34
-    },
-    {
-      "date": "2026-11-05",
-      "realized_pnl_usd": -0.28
     }
   ]
 }
